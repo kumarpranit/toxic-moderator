@@ -3,19 +3,19 @@
   "description": "",
   "features": {
     "id": {
-      "dtype": "large_string",
+      "dtype": "string",
       "_type": "Value"
     },
     "text": {
-      "dtype": "large_string",
+      "dtype": "string",
       "_type": "Value"
     },
     "source": {
-      "dtype": "large_string",
+      "dtype": "string",
       "_type": "Value"
     },
     "category": {
-      "dtype": "large_string",
+      "dtype": "string",
       "_type": "Value"
     },
     "severity": {
