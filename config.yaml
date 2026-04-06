@@ -1,0 +1,38 @@
+project:
+  name: toxic_moderator
+  seed: 42
+
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  splits_dir: data/splits
+  max_length: 128
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+
+labels:
+  categories:
+    - hate_speech
+    - threat_violence
+    - sexual_explicit
+    - spam_scam
+    - clean
+  severity_levels: [0, 1, 2]
+
+model:
+  base_model: distilbert-base-uncased
+  num_labels: 4
+  dropout: 0.3
+
+training:
+  batch_size: 32
+  learning_rate: 2e-5
+  num_epochs: 4
+  warmup_steps: 500
+  weight_decay: 0.01
+  output_dir: outputs/checkpoints
+
+inference:
+  threshold: 0.5
+  max_latency_ms: 100

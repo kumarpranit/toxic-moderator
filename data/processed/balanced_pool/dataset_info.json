@@ -1,0 +1,36 @@
+{
+  "citation": "",
+  "description": "",
+  "features": {
+    "id": {
+      "dtype": "large_string",
+      "_type": "Value"
+    },
+    "text": {
+      "dtype": "large_string",
+      "_type": "Value"
+    },
+    "source": {
+      "dtype": "large_string",
+      "_type": "Value"
+    },
+    "category": {
+      "dtype": "large_string",
+      "_type": "Value"
+    },
+    "severity": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "is_labeled": {
+      "dtype": "bool",
+      "_type": "Value"
+    },
+    "is_duplicate": {
+      "dtype": "bool",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": ""
+}
